@@ -1,0 +1,61 @@
+{
+    "nezhaV2.DelayMode.AutoDelayStatus|block": "čekat na dokončení",
+    "nezhaV2.DelayMode.NoDelay|block": "nečekat",
+
+    "nezhaV2.MovementDirection.CW|block": "po směru hodinových ručiček",
+    "nezhaV2.MovementDirection.CCW|block": "proti směru hodinových ručiček",
+
+    "nezhaV2.ServoMotionMode.CW|block": "po směru hodinových ručiček",
+    "nezhaV2.ServoMotionMode.CCW|block": "proti směru hodinových ručiček",
+    "nezhaV2.ServoMotionMode.ShortPath|block": "nejkratší cestou",
+
+    "nezhaV2.SportsMode.Degree|block": "stupňů",
+    "nezhaV2.SportsMode.Circle|block": "otáček",
+    "nezhaV2.SportsMode.Second|block": "sekund",
+
+    "nezhaV2.VerticallDirection.Up|block": "dopředu",
+    "nezhaV2.VerticallDirection.Down|block": "dozadu",
+
+    "nezhaV2.Uint.cm|block": "cm",
+    "nezhaV2.Uint.inch|block": "palců",
+
+    "nezhaV2.DistanceAndAngleUnit.Degree|block": "stupňů",
+    "nezhaV2.DistanceAndAngleUnit.Circle|block": "otáček",
+    "nezhaV2.DistanceAndAngleUnit.Second|block": "sekund",
+    "nezhaV2.DistanceAndAngleUnit.cm|block": "cm",
+    "nezhaV2.DistanceAndAngleUnit.inch|block": "palců",
+
+    "nezhaV2.MotorPostion.M1|block": "M1",
+    "nezhaV2.MotorPostion.M2|block": "M2",
+    "nezhaV2.MotorPostion.M3|block": "M3",
+    "nezhaV2.MotorPostion.M4|block": "M4",
+
+    "nezhaV2.move|block": "otáčej %motor %direction rychlostí %speed \\% o %value %mode || %isDelay",
+    "nezhaV2.moveToAbsAngle|block": "natoč %motor %turnMode na úhel %angle ° || %isDelay",
+    "nezhaV2.stop|block": "vypni motor %motor",
+    "nezhaV2.start|block": "spusť motor %motor rychlostí %speed \\%",
+    "nezhaV2.readAbsAngle|block": "absolutní úhel motoru %motor",
+    "nezhaV2.readRelAngle|block": "relativní úhel motoru %motor",
+    "nezhaV2.readSpeed|block": "rychlost motoru %motor (otáčky/s)",
+    "nezhaV2.reset|block": "vynuluj motor %motor",
+    "nezhaV2.resetRelAngleValue|block": "vynuluj relativní úhel motoru %motor",
+
+    "nezhaV2.setComboMotor|block": "nastav motory vozítka: levé kolo %motor_l, pravé kolo %motor_r",
+    "nezhaV2.comboRun|block": "jeď %direction rychlostí %speed \\%",
+    "nezhaV2.comboStop|block": "zastav vozítko",
+    "nezhaV2.setWheelPerimeter|block": "nastav obvod kola na %value %unit",
+    "nezhaV2.setWheelBase|block": "nastav rozchod kol (vzdálenost mezi koly) na %value %unit",
+    "nezhaV2.comboMove|block": "jeď %direction rychlostí %speed \\% o %value %uint",
+    "nezhaV2.comboStart|block": "spusť levé kolo rychlostí %speed_l \\% a pravé kolo rychlostí %speed_r \\%",
+    "nezhaV2.comboRotate|block": "otoč vozítko o %angle ° rychlostí %speed \\%",
+    "nezhaV2.setComboRotateCalibration|block": "nastav kalibrační koeficient otáčení na %factor",
+
+    "nezhaV2.readVersion|block": "číslo verze",
+
+    "{id:group}Basic functions": "Základní funkce",
+    "{id:group}Application functions": "Řízení vozítka",
+    "{id:group}export functions": "Ostatní",
+
+    "nezhaV2|block": "nezhaV2",
+    "{id:category}nezhaV2": "nezhaV2"
+}
