@@ -1,0 +1,60 @@
+{
+    "nezhaV2.DelayMode.AutoDelayStatus|block": "automatische Verzögerung",
+    "nezhaV2.DelayMode.NoDelay|block": "keine Verzögerung",
+
+    "nezhaV2.MovementDirection.CW|block": "im Uhrzeigersinn",
+    "nezhaV2.MovementDirection.CCW|block": "gegen den Uhrzeigersinn",
+
+    "nezhaV2.SportsMode.Circle|block": "Umdrehungen",
+    "nezhaV2.SportsMode.Degree|block": "Grad",
+    "nezhaV2.SportsMode.Second|block": "Sekunden",
+
+    "nezhaV2.Uint.cm|block": "Zentimeter",
+    "nezhaV2.Uint.inch|block": "Zoll",
+
+    "nezhaV2.DistanceAndAngleUnit.Circle|block": "Umdrehungen",
+    "nezhaV2.DistanceAndAngleUnit.Degree|block": "Grad",
+    "nezhaV2.DistanceAndAngleUnit.Second|block": "Sekunden",
+    "nezhaV2.DistanceAndAngleUnit.cm|block": "Zentimeter",
+    "nezhaV2.DistanceAndAngleUnit.inch|block": "Zoll",
+
+    "nezhaV2.ServoMotionMode.ShortPath|block": "kürzester Weg",
+    "nezhaV2.ServoMotionMode.CW|block": "im Uhrzeigersinn",
+    "nezhaV2.ServoMotionMode.CCW|block": "gegen den Uhrzeigersinn",
+
+    "nezhaV2.VerticallDirection.Up|block": "vorne",
+    "nezhaV2.VerticallDirection.Down|block": "hinten",
+
+    "nezhaV2.move|block": "stelle %motor ein, um mit %speed \\% Geschwindigkeit %direction zu drehen für %value %mode ||%isDelay ",
+    "nezhaV2.moveToAbsAngle|block": "stelle %motor ein, um über %turnMode zu Winkel %angle zu drehen ||%isDelay ",
+    "nezhaV2.stop|block": "stoppe %motor",
+    "nezhaV2.start|block": "stelle %motor auf %speed \\% und starte den Motor",
+
+    "nezhaV2.readAbsAngle|block": "absoluter Winkel von %motor",
+    "nezhaV2.readRelAngle|block": "relativer Winkel von %motor",
+    "nezhaV2.readSpeed|block": "Geschwindigkeit von %motor (Umdrehungen/s)",
+
+    "nezhaV2.reset|block": "Motor %motor auf Null zurücksetzen",
+    "nezhaV2.resetRelAngleValue|block": "relativen Winkel von %motor auf Null setzen",
+
+    "nezhaV2.setComboMotor|block": "kombinierte Motoren einstellen: linkes Rad %motor_l, rechtes Rad %motor_r",
+    "nezhaV2.comboRun|block": "fahre mit %speed \\% Geschwindigkeit nach %direction",
+    "nezhaV2.comboStop|block": "Bewegung stoppen",
+
+    "nezhaV2.setWheelPerimeter|block": "Radumfang auf %value %unit einstellen",
+    "nezhaV2.setWheelBase|block": "Radabstand (Abstand zwischen den Rädern) auf %value %unit einstellen",
+    "nezhaV2.setComboRotateCalibration|block": "Rotations-Kalibrierungsfaktor auf %factor einstellen",
+
+    "nezhaV2.comboMove|block": "fahre mit %speed \\% Geschwindigkeit nach %direction für %value %uint",
+    "nezhaV2.comboRotate|block": "drehe %angle Grad mit %speed \\% Geschwindigkeit",
+    "nezhaV2.comboStart|block": "linkes Rad auf %speed_l \\% und rechtes Rad auf %speed_r \\% einstellen und starten",
+
+    "nezhaV2.readVersion|block": "Versionsnummer",
+
+    "{id:group}Basic functions": "Basisfunktionen",
+    "{id:group}Application functions": "Kombinationsfunktionen",
+    "{id:group}export functions": "Sonstige",
+
+    "nezhaV2|block": "Nezha 2",
+    "{id:category}nezhaV2": "Nezha 2"
+}
