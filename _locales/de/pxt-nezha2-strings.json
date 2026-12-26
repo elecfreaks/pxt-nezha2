@@ -22,8 +22,8 @@
     "nezhaV2.ServoMotionMode.CW|block": "im Uhrzeigersinn",
     "nezhaV2.ServoMotionMode.CCW|block": "gegen den Uhrzeigersinn",
 
-    "nezhaV2.VerticallDirection.Up|block": "vorwärts",
-    "nezhaV2.VerticallDirection.Down|block": "rückwärts",
+    "nezhaV2.VerticallDirection.Up|block": "vorne",
+    "nezhaV2.VerticallDirection.Down|block": "hinten",
 
     "nezhaV2.move|block": "stelle %motor ein, um mit %speed \\% Geschwindigkeit %direction zu drehen für %value %mode ||%isDelay ",
     "nezhaV2.moveToAbsAngle|block": "stelle %motor ein, um über %turnMode zu Winkel %angle zu drehen ||%isDelay ",
@@ -55,6 +55,6 @@
     "{id:group}Application functions": "Kombinationsfunktionen",
     "{id:group}export functions": "Sonstige",
 
-    "nezhaV2|block": "NeZha 2",
-    "{id:category}nezhaV2": "NeZha 2"
+    "nezhaV2|block": "Nezha 2",
+    "{id:category}nezhaV2": "Nezha 2"
 }
